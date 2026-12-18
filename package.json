@@ -1,0 +1,11 @@
+{
+  "name": "map3d-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "3D map modeler (terrain + OSM buildings) with a chat-driven asset panel",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/parser.test.mjs"
+  }
+}

@@ -1,0 +1,12 @@
+# 비밀 키 — 절대 올리지 않기
+.env
+.env.*
+!.env.example
+
+# 실행 중 생기는 자료(방문자 수 등)
+data/
+
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

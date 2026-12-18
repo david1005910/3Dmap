@@ -1,0 +1,21 @@
+// 에셋 종류 정의(three.js 의존 없음 — 해석기 테스트에서도 쓴다)
+export const ASSET_TYPES = {
+  tree:     { name: '나무',    icon: '🌳', color: '#3f8f3a', aliases: ['나무', '활엽수', '가로수', 'tree', 'trees'] },
+  pine:     { name: '소나무',  icon: '🌲', color: '#2f6b3a', aliases: ['소나무', '침엽수', '전나무', 'pine'] },
+  car:      { name: '자동차',  icon: '🚗', color: '#d23b3b', aliases: ['자동차', '승용차', '차량', '차', 'car', 'cars'] },
+  bus:      { name: '버스',    icon: '🚌', color: '#2f7de1', aliases: ['버스', 'bus'] },
+  person:   { name: '사람',    icon: '🚶', color: '#e0a030', aliases: ['사람', '행인', '시민', '인물', 'person', 'people'] },
+  bench:    { name: '벤치',    icon: '🪑', color: '#8a5a32', aliases: ['벤치', '의자', 'bench'] },
+  lamp:     { name: '가로등',  icon: '💡', color: '#555b60', aliases: ['가로등', '조명', '전등', 'lamp', 'streetlight'] },
+  house:    { name: '주택',    icon: '🏠', color: '#e8dcc4', aliases: ['주택', '집', '단독주택', 'house'] },
+  building: { name: '빌딩',    icon: '🏢', color: '#9fc3d8', aliases: ['빌딩', '고층건물', '아파트', '건물', 'building'] },
+  tower:    { name: '타워',    icon: '🗼', color: '#d9d9d9', aliases: ['타워', '탑', '전망대', 'tower'] },
+  crane:    { name: '크레인',  icon: '🏗️', color: '#f2b705', aliases: ['크레인', '타워크레인', 'crane'] },
+  flag:     { name: '깃발',    icon: '🚩', color: '#e23d3d', aliases: ['깃발', '국기', '깃대', 'flag'] },
+  sign:     { name: '표지판',  icon: '🪧', color: '#1f6f5c', aliases: ['표지판', '간판', '안내판', 'sign'] },
+  label:    { name: '라벨',    icon: '🔤', color: '#ffffff', aliases: ['라벨', '글자', '텍스트', '문구', '이름표', 'label', 'text'] },
+  cone:     { name: '라바콘',  icon: '🔺', color: '#ff7a1a', aliases: ['라바콘', '꼬깔', '콘', 'cone'] },
+  balloon:  { name: '풍선',    icon: '🎈', color: '#ff4d6d', aliases: ['풍선', '열기구', 'balloon'] },
+  fountain: { name: '분수',    icon: '⛲', color: '#7cc6f0', aliases: ['분수', 'fountain'] },
+  pin:      { name: '핀',      icon: '📍', color: '#e5383b', aliases: ['핀', '마커', '위치표시', 'pin', 'marker'] },
+};
